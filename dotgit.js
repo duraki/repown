@@ -1,3 +1,5 @@
+//importScripts('../lib/pako_inflate.min.js', '../lib/jszip.min.js');
+
 const DEFAULT_OPTIONS = {
     "color": "grey",
     "notification": {
@@ -53,14 +55,14 @@ let max_connections;
 let notification_new_git;
 let notification_download;
 
-// Not supported on Firefox for Android
-if (chrome.browserAction.setIcon) {
-    chrome.browserAction.setIcon({
-        path: {
-            32: "icons/dotgit-32.png"
-        }
-    });
-}
+// // Not supported on Firefox for Android
+// if (chrome.browserAction.setIcon) {
+//     chrome.browserAction.setIcon({
+//         path: {
+//             32: "./icons/dotgit-32.png"
+//         }
+//     });
+// }
 
 
 function notification(title, message) {
